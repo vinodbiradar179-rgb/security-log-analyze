@@ -1,0 +1,14 @@
+time,severity,type,ip,user,count,source,detail
+2026-12-14 03:27:14,CRITICAL,Possible Account Compromise,198.51.100.23,bob,1,auth,Successful login for 'bob' right after 14 failed attempts from the same IP
+2026-12-14 16:30:05,CRITICAL,Command Injection,192.0.2.150,-,1,web,1 request(s). Example request: /ping?host=8.8.8.8;cat /etc/passwd
+2026-12-14 02:14:00,HIGH,Brute-Force Attack,203.0.113.45,-,60,auth,"60 failed logins within 2 min (60 total). Usernames tried: admin, oracle, postgres, root, test, ubuntu"
+2026-12-14 02:20:00,HIGH,SQL Injection,203.0.113.45,-,8,web,8 request(s). Example request: /products?id=1' OR 1=1--
+2026-12-14 03:26:10,HIGH,Brute-Force Attack,198.51.100.23,-,14,auth,14 failed logins within 2 min (14 total). Usernames tried: bob
+2026-12-14 11:42:00,HIGH,Path Traversal,192.0.2.99,-,4,web,4 request(s). Example request: /download?file=../../etc/passwd
+2026-12-14 16:30:05,HIGH,Path Traversal,192.0.2.150,-,1,web,1 request(s). Example request: /ping?host=8.8.8.8;cat /etc/passwd
+2026-12-14 01:05:00,MEDIUM,Scanner / Attack Tool,198.51.100.200,-,6,web,6 request(s). Tool signature in User-Agent: Nikto/2.5.0 (Evasions:None) (Test:Port Check)
+2026-12-14 02:20:00,MEDIUM,Scanner / Attack Tool,203.0.113.45,-,8,web,8 request(s). Tool signature in User-Agent: sqlmap/1.7.2#stable (https://sqlmap.org)
+2026-12-14 03:27:14,MEDIUM,Unusual Login Time,198.51.100.23,bob,1,auth,Successful login for 'bob' at 03:27 (outside normal hours)
+2026-12-14 04:05:33,MEDIUM,Unusual Login Time,10.0.0.12,carol,1,auth,Successful login for 'carol' at 04:05 (outside normal hours)
+2026-12-14 15:08:00,MEDIUM,Cross-Site Scripting (XSS),198.51.100.77,-,3,web,3 request(s). Example request: /search?q=<script>alert(1)</script>
+2026-12-14 01:05:00,LOW,Sensitive File Probe,198.51.100.200,-,6,web,6 request(s). Example request: /.env
